@@ -1,0 +1,6 @@
+{
+  "name": "Banana Alarm",
+  "description": "A gentle 10-second natural sound alarm clock with 26+ animal and weather soundscapes, custom music ringtones, quick alarms, weather-adaptive smart snooze & volume, offline Zmanim, and ambient display mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
